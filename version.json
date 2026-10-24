@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "major": 1,
-  "download_url": "https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/download/v1.3.0/cgfs-rig-anim-toolkit-v1.3.0.zip",
-  "changelog": "SKINNING: Smart Bind with body / clothing roles and bone assignments, Update Clothing, Polish Selected, mirror, smooth, transfer, cleanup and validate. EXPORT TO UNREAL: the skeletal mesh and named animation clips from the new EXPORT tab. The skeleton name converter is now the Mixamo / HIK Character Converter. Each animation clip exports only its own frame range.",
+  "download_url": "https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/download/v1.3.1/cgfs-rig-anim-toolkit-v1.3.1.zip",
+  "changelog": "Smart Bind no longer empties a mesh that has no construction history when Geodesic Voxel fails and it tries the next method.\nThe Mixamo / HIK Character Converter no longer makes a keyed Mixamo skeleton jump when it adds a root.\nFBX export keeps each clip's own frame rate when you export at different frame rates in the same Maya session.\nDelete Rig puts every joint back at its exact rest pose.",
   "upgrade_url": "https://cgfamilystudio.gumroad.com/l/cgfs-rig-anim-toolkit-pro",
   "discount_url": ""
 }
