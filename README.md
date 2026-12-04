@@ -40,4 +40,4 @@ SUPPORT
 ----------------------------------------------
 YouTube:  https://youtube.com/@CGFamilyStudio
 Patreon:  https://patreon.com/c/cgfamilystudio
-Email:    cgfamilytuts@gmail.com
+Email:    hello@cgfamilystudio.com
