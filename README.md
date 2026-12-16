@@ -3,8 +3,8 @@
 Rigging and animation tools for Autodesk Maya 2024 and later, by CGFamily Studio.
 Build the skeleton, rig it, skin it, animate it and ship it to Unreal, all from one dockable panel.
 
-**Latest release: 1.4.0**
-[Download the ZIP](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/latest) | [What's new](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/tag/v1.4.0)
+**Latest release: 1.4.2**
+[Download the ZIP](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/latest) | [What's new](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/tag/v1.4.2)
 
 ## New in 1.4.0
 
@@ -28,8 +28,9 @@ Build the skeleton, rig it, skin it, animate it and ship it to Unreal, all from 
 
 ## Install
 
-1. Download `cgfs-rig-anim-toolkit-v1.4.0.zip` from [Releases](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases) and unzip it anywhere. Keep the files together.
+1. Download `cgfs-rig-anim-toolkit-v1.4.2.zip` from [Releases](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases) and unzip it anywhere. Keep the files together.
 2. Open Maya and drag `installer.mel` into the viewport (or `installer.py` if no shelf button appears).
+   If Maya stops the install with a security warning, press **Allow** each time; if it then asks whether to save a new checksum for `userSetup.py`, press **Yes**.
 3. Click the **CGFS** shelf button.
 
 ## Update
