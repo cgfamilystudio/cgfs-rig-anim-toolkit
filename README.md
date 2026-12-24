@@ -3,8 +3,8 @@
 Rigging and animation tools for Autodesk Maya 2024 and later, by CGFamily Studio.
 Build the skeleton, rig it, skin it, animate it and ship it to Unreal, all from one dockable panel.
 
-**Latest release: 1.4.2**
-[Download the ZIP](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/latest) | [What's new](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/tag/v1.4.2)
+**Latest release: 1.4.3**
+[Download the ZIP](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/latest) | [What's new](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases/tag/v1.4.3)
 
 ## New in 1.4.0
 
@@ -28,10 +28,14 @@ Build the skeleton, rig it, skin it, animate it and ship it to Unreal, all from 
 
 ## Install
 
-1. Download `cgfs-rig-anim-toolkit-v1.4.2.zip` from [Releases](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases) and unzip it anywhere. Keep the files together.
-2. Open Maya and drag `installer.mel` into the viewport (or `installer.py` if no shelf button appears).
-   If Maya stops the install with a security warning, press **Allow** each time; if it then asks whether to save a new checksum for `userSetup.py`, press **Yes**.
-3. Click the **CGFS** shelf button.
+1. Download `cgfs-rig-anim-toolkit-v1.4.3.zip` from [Releases](https://github.com/cgfamilystudio/cgfs-rig-anim-toolkit/releases) and unzip it anywhere. Keep the files together.
+2. Open Maya, drag `installer.mel` into the viewport and press **Launch Now** in the box that opens. (No box and no shelf button? Drag `installer.py` instead.)
+3. Any time later, click the **CGFS** tab in the row of shelf tabs, then the button on it.
+
+Maya asks two questions the first time:
+
+- **"Untrusted Plugin Loading"** for `cgfs_undo.py`, when a tool first needs the toolkit's undo plug-in: tick **Apply to all plugins in this location**, then press **Allow**. Without the tick, Maya asks again in every session.
+- **"Secure UserSetup Checksum verification"** for `userSetup.py`, when you close Maya: press **Yes**.
 
 ## Update
 
@@ -47,7 +51,7 @@ Then in Maya: About tab > paste your license key > **Activate**.
 ## Unreal
 
 Make Unreal Ready gives a character UE5 joint names, a root and Unreal's (Epic's) joint axes.
-To play Epic's own animations on your character, use Unreal's IK Retargeter for now. **Pose Match** comes in 1.5.0.
+To play Epic's own animations on your character, use Unreal's IK Retargeter.
 
 ## This repository
 
